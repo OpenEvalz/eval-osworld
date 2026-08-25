@@ -1,0 +1,64 @@
+{
+  "openevalz_version": 1,
+  "eval": {
+    "id": "osworld",
+    "slug": "osworld",
+    "title": "OSWorld: Multimodal Computer Interaction Tasks",
+    "group": "Assistants",
+    "tags": [
+      "Agent"
+    ],
+    "source": "core"
+  },
+  "upstream": {
+    "repo": "https://github.com/UKGovernmentBEIS/inspect_evals",
+    "path": "src/inspect_evals/osworld",
+    "inspect_ai": "0.3.260",
+    "eval_version": "5-A",
+    "dependency": "osworld"
+  },
+  "execution": {
+    "class": "sandbox-local",
+    "cost_class": "high",
+    "sandbox": [
+      "scorer",
+      "solver"
+    ],
+    "requires_internet": true,
+    "fast": false,
+    "supports_k8s": false,
+    "environment": ""
+  },
+  "tasks": [
+    {
+      "name": "osworld",
+      "samples": 369
+    },
+    {
+      "name": "osworld_small",
+      "samples": 39
+    }
+  ],
+  "total_samples": 408,
+  "external_assets": [
+    {
+      "type": "git_clone",
+      "source": "https://github.com/xlang-ai/OSWorld.git",
+      "state": "pinned"
+    },
+    {
+      "type": "git_clone",
+      "source": "https://github.com/xlang-ai/OSWorld.git",
+      "state": "pinned"
+    },
+    {
+      "type": "direct_url",
+      "source": "https://raw.githubusercontent.com/epatey/fonts/main/fonts.tar.gz",
+      "state": "floating"
+    }
+  ],
+  "scaffolds": [
+    "baseline"
+  ],
+  "generated": "2026-08-25"
+}
